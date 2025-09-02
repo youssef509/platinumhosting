@@ -1,13 +1,6 @@
 # Platinum 🌐
 
-**Your one-stop solution for all```
-platinumhosting/
-├── 📱 src/
-│   ├── app/                    # Next.js App Router
-│   │   ├── (root)/
-│   │   │   ├── domain/         # Domain search page
-│   │   │   └── layout.tsx      # Root layout
-│   ├── api/ needs** - A modern domain registration and hosting management platform built with Next.js and integrated with ICDSoft Reseller API.
+**Your one-stop solution for all hosting needs** - A modern domain registration and hosting management platform built with Next.js and integrated with ICDSoft Reseller API.
 
 [![Next.js](https://img.shields.io/badge/Next.js-15.5.2-black?style=flat-square&logo=next.js)](https://nextjs.org/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.0-blue?style=flat-square&logo=typescript)](https://www.typescriptlang.org/)
@@ -53,7 +46,7 @@ platinumhosting/
 ## 📁 Project Structure
 
 ```
-tawartech/
+platinumhosting/
 ├── 📱 src/
 │   ├── app/                    # Next.js App Router
 │   │   ├── (root)/

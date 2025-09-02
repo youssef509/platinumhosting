@@ -39,3 +39,8 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# documentation files
+agent.md
+COMPONENT_DOCS.md
+components/domains/README.md
